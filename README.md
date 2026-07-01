@@ -19,7 +19,6 @@ cp .env.example .env
 
 php artisan key:generate
 php artisan migrate --seed
-npm run build
 ```
 
 ## Запуск
